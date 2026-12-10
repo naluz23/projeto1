@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimensão Personagens • Rick and Morty</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <p class="eyebrow">PROJETO 02 · RICK AND MORTY API</p>
+    <h1>Dimensão Personagens</h1>
+    <p>Encontre habitantes de diferentes dimensões.</p>
+  </header>
+  <main>
+    <section class="filters">
+      <input id="nameFilter" type="search" placeholder="Nome do personagem..." aria-label="Nome do personagem">
+      <select id="statusFilter" aria-label="Filtrar por status">
+        <option value="">Todos os status</option><option value="alive">Vivo</option><option value="dead">Morto</option><option value="unknown">Desconhecido</option>
+      </select>
+      <button id="filterButton">Filtrar</button>
+      <button id="clearButton" class="light">Limpar</button>
+    </section>
+    <p id="message" role="status">Carregando personagens...</p>
+    <section id="characters" class="grid"></section>
+    <nav class="pagination">
+      <button id="previous" class="light" disabled>← Anterior</button>
+      <span id="pageLabel">Página 1</span>
+      <button id="next">Próxima →</button>
+    </nav>
+  </main>
+  <footer>API: <a href="https://rickandmortyapi.com/" target="_blank" rel="noreferrer">The Rick and Morty API</a></footer>
+</body>
+</html>
